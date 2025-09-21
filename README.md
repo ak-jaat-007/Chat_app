@@ -42,7 +42,7 @@ A **React-based real-time chat application** with authentication, Redux state ma
 ## Tech Stack
 - **Frontend:** React, Redux Toolkit, React Router, Socket.io-client, TailwindCSS (optional)
 - **Backend:** Node.js, Express.js, MongoDB, Mongoose, Socket.io
-- **Deployment:** Vercel / Netlify (frontend), Railway / Render (backend)
+- **Deployment:** Vercel 
 
 ---
 
@@ -56,7 +56,7 @@ A **React-based real-time chat application** with authentication, Redux state ma
 ---
 
 ### Backend Setup
-```bash
+
 cd backend
 npm install
 node index.js
@@ -85,7 +85,7 @@ backend/
  ├─ models/              # MongoDB models
  └─ index.js             # Express + Socket.io server
 
-# Usage
+### Usage
 
 Open the frontend app in your browser.
 
@@ -114,3 +114,6 @@ Add typing indicators and message read receipts
 Support group chats
 
 Enhance AI responses with context-aware conversations
+
+### Author 
+  Aman Kaliramna
